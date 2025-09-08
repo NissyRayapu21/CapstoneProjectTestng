@@ -43,6 +43,8 @@ public class HomePage {
 	public void HomePageNavi2() throws InterruptedException {
 		driver.manage().window().maximize();
 		Thread.sleep(2000);
+		driver.findElement(By.xpath("//a[@aria-label='dismiss cookie message']")).click();
+		Thread.sleep(1000);
 		driver.findElement(By.xpath("//h2[normalize-space()='Health Insurance Navigation']")).click();
 		Thread.sleep(2000);
 		driver.findElement(By.xpath("(//h2[normalize-space()='Educating Towards a Healthier Community'])[1]"));
